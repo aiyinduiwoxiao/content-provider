@@ -19,3 +19,5 @@
 ## 行业计划
 
 - [文旅牵线](https://gitee.com/ljyzp/hangye/blob/master/租赁和商务服务业L/商务服务业72/其他商务服务业729/旅行社及相关服务7291/文旅牵线/README.md)：内容供给者 × 线下文旅（早期讨论稿）。
+
+<a href="https://github.com/deepseek-ai/deepseek-harness"><img src="assets/dsh-badge.png" alt="powered by dsh" width="121" height="20"></a>
