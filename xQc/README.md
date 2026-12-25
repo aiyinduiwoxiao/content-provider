@@ -59,7 +59,7 @@
 
 ## 关联项目
 
-- [文旅牵线](https://gitee.com/ljyzp/hangye/blob/master/租赁和商务服务业L/商务服务业72/其他商务服务业729/旅行社及相关服务7291/文旅牵线/README.md)：想法；A4 的“xQc 式随身装置”“Vibe Coding”“XQC语速学”“慢速交通”等。
+- [文旅牵线](https://gitee.com/ljyzp/hangye/blob/main/租赁和商务服务业L/商务服务业72/其他商务服务业729/旅行社及相关服务7291/文旅牵线/README.md)：想法；A4 的“xQc 式随身装置”“Vibe Coding”“XQC语速学”“慢速交通”等。
 
 ## 待确认
 
