@@ -20,8 +20,8 @@
 
 - [文旅牵线](https://gitee.com/ljyzp/hangye/blob/main/租赁和商务服务业L/商务服务业72/其他商务服务业729/旅行社及相关服务7291/文旅牵线/README.md)：内容供给者 × 线下文旅（早期讨论稿）。
 
-## 名称由来
+## 联想
 
-“内容供给者”曾被语音识别成“内容攻击者”，由此联想到朝鲜普天堡电子乐团的歌曲《攻击战》。视频：[武德炸裂《攻击战-Offensive warfare》普天堡电子乐团(中朝双语字幕)](https://www.bilibili.com/video/BV1F14y127JP/)（bilibili）。
+“内容供给者”曾被语音识别成“内容攻击者”，由此联想到朝鲜普天堡电子乐团的歌曲《攻击战》。纯属联想。视频：[武德炸裂《攻击战-Offensive warfare》普天堡电子乐团(中朝双语字幕)](https://www.bilibili.com/video/BV1F14y127JP/)（bilibili）。
 
 <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="assets/dsh-badge.png" alt="powered by dsh" width="121" height="20"></a>
