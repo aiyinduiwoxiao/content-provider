@@ -5,7 +5,7 @@
 版本/日期：2026-12-26  
 许可：文字与资料整理 CC BY-SA 4.0（见 `LICENSE-CC-BY-SA-4.0.txt`）。
 
-仓库：<https://gitee.com/ljyzp/neironggongjizhe>
+仓库：<https://gitee.com/ljyzp/content-provider> · <https://github.com/aiyinduiwoxiao/content-provider>
 
 > 本仓库只公开国外人物资料（目前为 xQc 与 IShowSpeed）；国内人物资料放在本机 `国内/`，内部笔记放在本机 `内部/`。这两个文件夹都在 `.gitignore` 中忽略，不纳入 Git，也不随远端发布。人物信息多为公开资料与计划构想；标有“待核”“用户构想”“待确认”的内容尚未核实，引用或对外使用前需向本人/团队确认。
 
